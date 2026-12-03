@@ -6,3 +6,7 @@ Learn about Kernel
 IDE
 
 Git conventions
+
+Token
+
+Cloning
