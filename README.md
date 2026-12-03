@@ -10,3 +10,7 @@ Git conventions
 Token
 
 Cloning
+
+Antigravity suimple usecas
+
+Codex use to create guideline
